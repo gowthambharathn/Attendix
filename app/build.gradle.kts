@@ -61,6 +61,7 @@ dependencies {
 
     //SQL Cipher
     implementation(libs.android.database.sqlcipher)
+    implementation(libs.androidx.sqlite.ktx)
 
 
     //Room
