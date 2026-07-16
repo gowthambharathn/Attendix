@@ -62,7 +62,7 @@ fun Read() {
             .getAllUsers()
 
         users.forEach {
-            Log.d("ROOM_TEST", it.toString())
+            Log.d("ROOM", it.toString())
         }
     }
 }
